@@ -1,0 +1,22 @@
+{
+  "name": "IndiaVerse - Discover India's Heritage",
+  "short_name": "IndiaVerse",
+  "description": "Explore India's cultural heritage through immersive experiences",
+  "theme_color": "#f97316",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/india-verse-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/india-verse-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

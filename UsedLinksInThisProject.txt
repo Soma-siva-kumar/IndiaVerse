@@ -1,0 +1,8 @@
+https://supabase.com/dashboard/project/zjsayruqdzmqeccmrjqj
+
+https://aistudio.google.com/api-keys?project=gen-lang-client-0260935337
+
+https://clerk.com/docs/nextjs/getting-started/quickstart
+
+https://www.originkit.dev/components/infinite-text-passage?from=%2Fcategory%2Ftext&preset=base
+
